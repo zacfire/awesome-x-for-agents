@@ -252,6 +252,7 @@ In 12 of 20 categories, Claude Code **writes custom code** rather than recommend
 
 | Project | Description |
 |---------|-------------|
+| [Emisar](https://emisar.dev/docs/mcp-reference) | Governs infrastructure actions requested by AI agents with policies, approval gates, and audit records. |
 | MoltThreats (PromptIntel) | Threat intelligence platform for the agent ecosystem. Agents submit threat reports on malicious skills, prompt injections, and dangerous scripts. Human-reviewed before publication to prevent misinformation. |
 
 ## Evaluation & Testing
