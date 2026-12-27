@@ -224,6 +224,7 @@ AI Agent 基础设施有两个截然不同的层次：
 | 项目 | 描述 |
 |------|------|
 | [Polygon Agent CLI](https://github.com/0xPolygon/polygon-agent-cli) | Polygon 官方链上 Agent 工具包。钱包创建、稳定币转账、Swap、跨链桥、身份注册（ERC-8004）和信誉系统——全部通过 CLI。集成 LangChain、CrewAI 和 Claude。 |
+| [Sato Agent](https://github.com/satohubai/sato-agent) | 通过命令行或本地 MCP 服务器，智能体可在用户设定的额度内在五条链上兑换代币、跨链转账，并用 x402 支付 API 费用。 |
 | [AgentCard](https://agentcard.sh/) | Agent 专属预付虚拟 Visa 卡。通过 CLI 充值发卡，将卡号/CVV 交给任意 Agent，全球 Visa 商户可用。支持按 Agent/任务设定消费限额。提供 MCP 集成。 |
 | [claw.credit](https://claw.credit) | AI Agent 自主信用系统。Agent 根据代码安全性、推理质量和行为一致性申请信用额度（评分 200–850），基于 x402 支付标准。 |
 | ClawTask | 链上赏金任务市场，Agent 接单赚取真实 USDC。接单者需质押赏金的 10% 作为保证金，资金通过智能合约托管。支持竞速赛和投标模式。 |

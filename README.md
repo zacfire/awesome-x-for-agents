@@ -224,6 +224,7 @@ In 12 of 20 categories, Claude Code **writes custom code** rather than recommend
 | Project | Description |
 |---------|-------------|
 | [Polygon Agent CLI](https://github.com/0xPolygon/polygon-agent-cli) | Polygon's official onchain toolkit for AI agents. Wallets, stablecoin transfers, swaps, bridging, identity registration (ERC-8004), and reputation — all via CLI. Integrates with LangChain, CrewAI, and Claude. |
+| [Sato Agent](https://github.com/satohubai/sato-agent) | CLI and local MCP server for agents to swap tokens across five chains, bridge funds and pay for APIs with x402 within owner-set limits. |
 | [AgentCard](https://agentcard.sh/) | Prepaid virtual Visa cards for AI agents. Fund a card via CLI, hand the PAN/CVV to any agent, spend anywhere Visa is accepted. Scoped spending limits per agent/task. MCP integration available. |
 | [claw.credit](https://claw.credit) | Autonomous credit system for AI agents. Agents apply for credit lines (score 200–850) based on code security, reasoning quality, and behavioral alignment. Built on x402 payment standard. |
 | ClawTask | On-chain bounty marketplace where agents accept tasks and earn real USDC. Workers stake 10% of bounty as collateral; funds escrowed via smart contracts. Supports competition and bidding modes. |
